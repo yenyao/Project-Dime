@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dndjof42cndbm"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qufic"]
+radius = 0.59472656
+height = 1.9892578
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jxh3v"]
+albedo_color = Color(0.36506915, 0.6352087, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_gvwxl"]
+material = SubResource("StandardMaterial3D_jxh3v")
+
+[node name="Libero" type="CharacterBody3D" unique_id=765453016]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=87563326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12056303, 0)
+shape = SubResource("CapsuleShape3D_qufic")
+
+[node name="PlaceholderModel" type="MeshInstance3D" parent="CollisionShape3D" unique_id=2104553366]
+mesh = SubResource("CapsuleMesh_gvwxl")
