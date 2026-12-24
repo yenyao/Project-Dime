@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://d0bnrn2rvnhm3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85ncp"]
+bg_color = Color(0.6, 0.5406761, 0.35637397, 1)
+
+[node name="Control" type="Control" unique_id=464090699]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=2028734961]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.5
+offset_top = -2.5
+offset_right = 7.5
+offset_bottom = 2.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_85ncp")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=460255688]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 100.0
+offset_top = -398.0
+offset_right = 408.0
+offset_bottom = -122.99988
+grow_vertical = 0
+offset_transform_enabled = true
+offset_transform_pivot = Vector2(6.79, 0)
+theme_override_constants/separation = 17
+alignment = 1
+
+[node name="StartBtn" type="Button" parent="VBoxContainer" unique_id=1700756887]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Start"
+
+[node name="SettingsBtn" type="Button" parent="VBoxContainer" unique_id=1764855131]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Settings"
+
+[node name="QuitBtn" type="Button" parent="VBoxContainer" unique_id=788125742]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Quit"
