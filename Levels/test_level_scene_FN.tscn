@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dnaflof0ymrv1"]
+
+[ext_resource type="PackedScene" uid="uid://dndjof42cndbm" path="res://Scenes/Characters/CB_Libero.tscn" id="1_gv5le"]
+[ext_resource type="Script" uid="uid://b2s25oake8jkd" path="res://Scenes/Characters/cb_libero.gd" id="2_3d03o"]
+[ext_resource type="PackedScene" uid="uid://lldxgv8makm8" path="res://Scenes/Characters/CB_Court.tscn" id="3_ejv15"]
+
+[node name="TestLevelScene_FN" type="Node3D" unique_id=1718189756]
+
+[node name="Libero" parent="." unique_id=765453016 instance=ExtResource("1_gv5le")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.360282, 1.379437, 0.12666273)
+script = ExtResource("2_3d03o")
+
+[node name="CbCourt" parent="." unique_id=1487725269 instance=ExtResource("3_ejv15")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1962144878]
+transform = Transform3D(-0.9991064, 0.001599197, 0.042233683, 0.04226395, 0.037804235, 0.99839103, 1.1916342e-08, 0.99928385, -0.03783804, 0, 16.251347, 0)
