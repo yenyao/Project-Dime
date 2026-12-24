@@ -10,6 +10,9 @@ albedo_color = Color(0.36506915, 0.6352087, 1, 1)
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_gvwxl"]
 material = SubResource("StandardMaterial3D_jxh3v")
 
+[sub_resource type="BoxMesh" id="BoxMesh_fcfaj"]
+size = Vector3(2.9006348, 1, 0.43847656)
+
 [node name="Libero" type="CharacterBody3D" unique_id=765453016]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=87563326]
@@ -18,3 +21,7 @@ shape = SubResource("CapsuleShape3D_qufic")
 
 [node name="PlaceholderModel" type="MeshInstance3D" parent="CollisionShape3D" unique_id=2104553366]
 mesh = SubResource("CapsuleMesh_gvwxl")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D/PlaceholderModel" unique_id=13924275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9503174, 0, -0.072753906)
+mesh = SubResource("BoxMesh_fcfaj")
