@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://d0bnrn2rvnhm3"]
 
+[ext_resource type="Script" uid="uid://bwyjwsm83jfyu" path="res://Levels/MainMenu/main_menu.gd" id="1_pdyux"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85ncp"]
 bg_color = Color(0.6, 0.5406761, 0.35637397, 1)
 
@@ -43,15 +45,16 @@ corner_detail = 5
 shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
 shadow_size = 10
 
-[node name="Control" type="Control" unique_id=464090699]
+[node name="MainMenu" type="Control" unique_id=464090699]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_pdyux")
 
-[node name="Panel" type="Panel" parent="." unique_id=2028734961]
+[node name="BackgroundPanel" type="Panel" parent="." unique_id=2028734961]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -64,7 +67,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_85ncp")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=460255688]
+[node name="ButtonContainer" type="VBoxContainer" parent="." unique_id=460255688]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -79,7 +82,7 @@ offset_transform_pivot = Vector2(6.79, 0)
 theme_override_constants/separation = 17
 alignment = 1
 
-[node name="StartBtn" type="Button" parent="VBoxContainer" unique_id=1700756887]
+[node name="StartBtn" type="Button" parent="ButtonContainer" unique_id=1700756887]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
@@ -87,7 +90,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
 theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Start"
 
-[node name="SettingsBtn" type="Button" parent="VBoxContainer" unique_id=171531099]
+[node name="SettingsBtn" type="Button" parent="ButtonContainer" unique_id=171531099]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
@@ -95,10 +98,12 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
 theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Settings"
 
-[node name="QuitBtn" type="Button" parent="VBoxContainer" unique_id=558414275]
+[node name="QuitBtn" type="Button" parent="ButtonContainer" unique_id=558414275]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
 theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Quit"
+
+[connection signal="pressed" from="ButtonContainer/StartBtn" to="." method="_on_start_btn_pressed"]
