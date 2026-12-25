@@ -107,3 +107,4 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Quit"
 
 [connection signal="pressed" from="ButtonContainer/StartBtn" to="." method="_on_start_btn_pressed"]
+[connection signal="pressed" from="ButtonContainer/SettingsBtn" to="." method="_on_settings_btn_pressed"]
