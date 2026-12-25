@@ -3,6 +3,46 @@
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85ncp"]
 bg_color = Color(0.6, 0.5406761, 0.35637397, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h15vq"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mdne7"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.25490198, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pdyux"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
 [node name="Control" type="Control" unique_id=464090699]
 layout_mode = 3
 anchors_preset = 15
@@ -42,14 +82,23 @@ alignment = 1
 [node name="StartBtn" type="Button" parent="VBoxContainer" unique_id=1700756887]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Start"
 
-[node name="SettingsBtn" type="Button" parent="VBoxContainer" unique_id=1764855131]
+[node name="SettingsBtn" type="Button" parent="VBoxContainer" unique_id=171531099]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Settings"
 
-[node name="QuitBtn" type="Button" parent="VBoxContainer" unique_id=788125742]
+[node name="QuitBtn" type="Button" parent="VBoxContainer" unique_id=558414275]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Quit"
