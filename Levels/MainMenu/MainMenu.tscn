@@ -1,0 +1,189 @@
+[gd_scene format=3 uid="uid://d0bnrn2rvnhm3"]
+
+[ext_resource type="Script" uid="uid://bwyjwsm83jfyu" path="res://Levels/MainMenu/main_menu.gd" id="1_pdyux"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85ncp"]
+bg_color = Color(0.6, 0.5406761, 0.35637397, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h15vq"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mdne7"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.25490198, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pdyux"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u6fy6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_twtkn"]
+bg_color = Color(0.6, 0.32663956, 0.24528755, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_size = 4
+shadow_offset = Vector2(5, 5)
+
+[node name="MainMenu" type="Control" unique_id=464090699]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pdyux")
+
+[node name="BackgroundPanel" type="Panel" parent="." unique_id=2028734961]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.5
+offset_top = -2.5
+offset_right = 7.5
+offset_bottom = 2.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_85ncp")
+
+[node name="ButtonContainer" type="VBoxContainer" parent="." unique_id=460255688]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 100.0
+offset_top = -398.0
+offset_right = 408.0
+offset_bottom = -122.99988
+grow_vertical = 0
+offset_transform_enabled = true
+offset_transform_pivot = Vector2(6.79, 0)
+theme_override_constants/separation = 17
+alignment = 1
+
+[node name="StartBtn" type="Button" parent="ButtonContainer" unique_id=1700756887]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
+text = "Start"
+
+[node name="SettingsBtn" type="Button" parent="ButtonContainer" unique_id=171531099]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
+text = "Settings"
+
+[node name="QuitBtn" type="Button" parent="ButtonContainer" unique_id=558414275]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
+text = "Quit"
+
+[node name="QuitPopupContainer" type="PanelContainer" parent="." unique_id=1834314837]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -276.0
+offset_top = -74.0
+offset_right = 284.0
+offset_bottom = 140.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_u6fy6")
+
+[node name="QuitPopupPanel" type="Panel" parent="QuitPopupContainer" unique_id=1262690567]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_twtkn")
+
+[node name="ConfirmationText" type="RichTextLabel" parent="QuitPopupContainer/QuitPopupPanel" unique_id=739166058]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -267.0
+offset_top = 15.0
+offset_right = 253.0
+offset_bottom = 142.0
+grow_horizontal = 2
+theme_override_colors/default_color = Color(1, 1, 1, 0.92156863)
+theme_override_font_sizes/normal_font_size = 45
+text = "Are you sure you want to quit?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonContainer" type="HBoxContainer" parent="QuitPopupContainer/QuitPopupPanel" unique_id=1547978543]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -66.53
+offset_bottom = -3.5299988
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 165
+alignment = 1
+
+[node name="YesBtn" type="Button" parent="QuitPopupContainer/QuitPopupPanel/ButtonContainer" unique_id=691568038]
+layout_mode = 2
+theme_override_constants/click_margin = 5
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
+text = "Yes"
+
+[node name="NoBtn" type="Button" parent="QuitPopupContainer/QuitPopupPanel/ButtonContainer" unique_id=1142182120]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
+text = "No"
+
+[connection signal="pressed" from="ButtonContainer/StartBtn" to="." method="_on_start_btn_pressed"]
+[connection signal="pressed" from="ButtonContainer/SettingsBtn" to="." method="_on_settings_btn_pressed"]
+[connection signal="pressed" from="ButtonContainer/QuitBtn" to="." method="_on_quit_btn_pressed"]
+[connection signal="pressed" from="QuitPopupContainer/QuitPopupPanel/ButtonContainer/YesBtn" to="." method="_on_yes_btn_pressed"]
+[connection signal="pressed" from="QuitPopupContainer/QuitPopupPanel/ButtonContainer/NoBtn" to="." method="_on_no_btn_pressed"]

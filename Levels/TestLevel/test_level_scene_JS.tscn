@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://civoy4rn6xxho"]
+
+[ext_resource type="PackedScene" uid="uid://lldxgv8makm8" path="res://Scenes/Characters/CB_Court.tscn" id="1_0deu8"]
+
+[node name="TestLvelSceneJs" type="Node3D" unique_id=1214403097]
+
+[node name="CbCourt" parent="." unique_id=1487725269 instance=ExtResource("1_0deu8")]
