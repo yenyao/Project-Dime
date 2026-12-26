@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d1ifd44n3orqr"]
+
+[ext_resource type="PackedScene" uid="uid://lldxgv8makm8" path="res://Scenes/Characters/CB_Court.tscn" id="1_brqpb"]
+[ext_resource type="Script" uid="uid://c4u38mypmqkjk" path="res://Levels/score_text.gd" id="2_hu88p"]
+[ext_resource type="PackedScene" uid="uid://dndjof42cndbm" path="res://Scenes/Characters/CB_Libero.tscn" id="3_kco7i"]
+[ext_resource type="Script" uid="uid://b2s25oake8jkd" path="res://Scenes/Characters/cb_libero.gd" id="4_yr2r0"]
+
+[node name="Node3D" type="Node3D" unique_id=501269240]
+
+[node name="CbCourt" parent="." unique_id=1487725269 instance=ExtResource("1_brqpb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25074303, 0, 0.23443794)
+
+[node name="ScoreText" type="Label" parent="." unique_id=943588096]
+offset_left = 100.0
+offset_top = 50.0
+offset_right = 140.0
+offset_bottom = 105.0
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_hu88p")
+
+[node name="Libero" parent="." unique_id=765453016 instance=ExtResource("3_kco7i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0514642, 1.3794371, 1.2997032)
+script = ExtResource("4_yr2r0")

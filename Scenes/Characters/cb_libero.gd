@@ -31,3 +31,14 @@ func _physics_process(delta):
 	# moving the character
 	velocity = target_velocity
 	move_and_slide()
+	changeScore()
+
+# TODO - Remove key input once we can begin implementing ball/player/court interaction
+# TODO - Also means removing key input from project settings
+func changeScore() -> void:
+	if Input.is_action_just_pressed("add_score"):
+		ScoreManager.increaseScore()
+	if Input.is_action_just_pressed("subtract_score"):
+		ScoreManager.decreaseScore()
+	if Input.is_action_just_pressed("reset_score"):
+		ScoreManager.resetScore()
