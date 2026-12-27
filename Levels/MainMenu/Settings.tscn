@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://d1p7u5knbhxpf"]
+
+[ext_resource type="Script" uid="uid://c8gb3c0alxrqx" path="res://Levels/MainMenu/settings.gd" id="1_t1les"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b1uk1"]
+bg_color = Color(0.6, 0.5406761, 0.35637397, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t1les"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ghn8i"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.25490198, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b11p6"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
+[node name="Settings" type="Control" unique_id=1862918393]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t1les")
+
+[node name="BackgroundPanel" type="Panel" parent="." unique_id=1550051738]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.5
+offset_top = -2.5
+offset_right = 7.5
+offset_bottom = 2.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_b1uk1")
+
+[node name="BackBtn" type="Button" parent="." unique_id=1423636443]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 40.23
+offset_top = -134.0
+offset_right = 212.23
+offset_bottom = -40.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_t1les")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ghn8i")
+theme_override_styles/hover = SubResource("StyleBoxFlat_b11p6")
+text = "Back"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1016991028]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -153.5
+offset_top = 75.0
+offset_right = 153.5
+offset_bottom = 179.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 65
+text = "Settings"
+tab_size = 10
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="BackBtn" to="." method="_on_back_btn_pressed"]
