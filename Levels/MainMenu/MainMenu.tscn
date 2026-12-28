@@ -101,6 +101,22 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
 theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "Start"
 
+[node name="HowToPlayBtn" type="Button" parent="ButtonContainer" unique_id=1930794181]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
+text = "How to Play"
+
+[node name="HighScoreBtn" type="Button" parent="ButtonContainer" unique_id=579262360]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_h15vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mdne7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
+text = "High Scores"
+
 [node name="SettingsBtn" type="Button" parent="ButtonContainer" unique_id=171531099]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
@@ -183,6 +199,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_pdyux")
 text = "No"
 
 [connection signal="pressed" from="ButtonContainer/StartBtn" to="." method="_on_start_btn_pressed"]
+[connection signal="pressed" from="ButtonContainer/HighScoreBtn" to="." method="_on_high_score_btn_pressed"]
 [connection signal="pressed" from="ButtonContainer/SettingsBtn" to="." method="_on_settings_btn_pressed"]
 [connection signal="pressed" from="ButtonContainer/QuitBtn" to="." method="_on_quit_btn_pressed"]
 [connection signal="pressed" from="QuitPopupContainer/QuitPopupPanel/ButtonContainer/YesBtn" to="." method="_on_yes_btn_pressed"]
