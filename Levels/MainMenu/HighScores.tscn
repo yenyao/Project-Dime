@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://belcttbjka2jy"]
+
+[ext_resource type="Script" uid="uid://dgxixk4x7hi8h" path="res://Levels/MainMenu/high_scores.gd" id="1_jr7mr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ypyx"]
+bg_color = Color(0.6, 0.5406761, 0.35637397, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jr7mr"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yvn4k"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.25490198, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bgfk2"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0.1882353, 0.1882353, 0.1882353, 0.6)
+shadow_size = 10
+
+[node name="HighScores" type="Control" unique_id=2005310423]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jr7mr")
+
+[node name="BackgroundPanel" type="Panel" parent="." unique_id=447951694]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.5
+offset_top = -2.5
+offset_right = 7.5
+offset_bottom = 2.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_0ypyx")
+
+[node name="BackBtn" type="Button" parent="." unique_id=1536469007]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 40.23
+offset_top = -134.0
+offset_right = 212.23
+offset_bottom = -40.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_jr7mr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yvn4k")
+theme_override_styles/hover = SubResource("StyleBoxFlat_bgfk2")
+text = "Back"
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1982440347]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -198.0
+offset_top = 75.0
+offset_right = 210.5
+offset_bottom = 179.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 65
+text = "High Scores"
+tab_size = 10
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreListContainer" type="VBoxContainer" parent="." unique_id=997717718]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -195.0
+offset_top = -137.50006
+offset_right = 198.0
+offset_bottom = 272.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_pivot = Vector2(6.79, 0)
+theme_override_constants/separation = 17
+alignment = 1
+
+[node name="First" type="Label" parent="ScoreListContainer" unique_id=1220647291]
+layout_mode = 2
+
+[node name="Second" type="Label" parent="ScoreListContainer" unique_id=199171349]
+layout_mode = 2
+
+[node name="Third" type="Label" parent="ScoreListContainer" unique_id=330840625]
+layout_mode = 2
+
+[node name="Fourth" type="Label" parent="ScoreListContainer" unique_id=2042418185]
+layout_mode = 2
+
+[node name="Fifth" type="Label" parent="ScoreListContainer" unique_id=1117455446]
+layout_mode = 2
+
+[node name="Sixth" type="Label" parent="ScoreListContainer" unique_id=1812836794]
+layout_mode = 2
+
+[node name="Seventh" type="Label" parent="ScoreListContainer" unique_id=1977938991]
+layout_mode = 2
+
+[node name="Eighth" type="Label" parent="ScoreListContainer" unique_id=907543611]
+layout_mode = 2
+
+[node name="Ninth" type="Label" parent="ScoreListContainer" unique_id=1621848679]
+layout_mode = 2
+
+[node name="Tenth" type="Label" parent="ScoreListContainer" unique_id=1946723825]
+layout_mode = 2
+
+[connection signal="pressed" from="BackBtn" to="." method="_on_back_btn_pressed"]

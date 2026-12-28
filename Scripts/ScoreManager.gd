@@ -17,5 +17,8 @@ func getScore() -> int:
 	return _score
 
 func resetScore() -> void:
-	_score = 0
-	scoreChange.emit(_score)
+	# _score = 0
+	# scoreChange.emit(_score)
+	if _score > ScoreBoard.highestRecord:
+		ScoreBoard.highestRecord = _score
+	ScoreBoard.saveScore(_score)
