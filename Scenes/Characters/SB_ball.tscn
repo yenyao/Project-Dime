@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://byetcs4eirbaq"]
+
+[ext_resource type="Material" uid="uid://bk3gukff0q733" path="res://Materials/mat_ball.tres" id="1_e1a8b"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_o3it3"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_6gv1g"]
+
+[node name="SbBall" type="StaticBody3D" unique_id=1693044940]
+
+[node name="SbBall_collisionShape" type="CollisionShape3D" parent="." unique_id=412383199]
+transform = Transform3D(0.45, 0, 0, 0, 0.45, 0, 0, 0, 0.45, 0, 0, 0)
+shape = SubResource("SphereShape3D_o3it3")
+
+[node name="SbBall_mesh" type="MeshInstance3D" parent="SbBall_collisionShape" unique_id=1039290139]
+material_override = ExtResource("1_e1a8b")
+mesh = SubResource("SphereMesh_6gv1g")

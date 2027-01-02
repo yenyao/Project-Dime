@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cpksivxn6y2c0"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_cbuk0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7d5ki"]
+albedo_color = Color(0, 0.24139738, 1, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_pceqc"]
+material = SubResource("StandardMaterial3D_7d5ki")
+
+[node name="BallPathIndicator" type="StaticBody3D" unique_id=1116669741]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=817629945]
+shape = SubResource("SphereShape3D_cbuk0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=1675281990]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+mesh = SubResource("SphereMesh_pceqc")

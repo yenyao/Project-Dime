@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bk3gukff0q733"]
+
+[ext_resource type="Texture2D" uid="uid://dv1o5rnio0n53" path="res://Materials/volleyball_basic_texture.png" id="1_tgyun"]
+
+[resource]
+albedo_texture = ExtResource("1_tgyun")

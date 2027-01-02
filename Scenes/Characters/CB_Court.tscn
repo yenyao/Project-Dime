@@ -1,17 +1,29 @@
 [gd_scene format=3 uid="uid://lldxgv8makm8"]
 
+[ext_resource type="Material" uid="uid://py2x8aowhjm1" path="res://Materials/mat_court.tres" id="1_e55i2"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_llq6h"]
 size = Vector3(30, 1, 15)
 
 [sub_resource type="BoxMesh" id="BoxMesh_e55i2"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_pchfx"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_40bjb"]
+
 [node name="CbCourt" type="StaticBody3D" unique_id=1487725269]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=178444340]
+[node name="Floor" type="CollisionShape3D" parent="." unique_id=178444340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 shape = SubResource("BoxShape3D_llq6h")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=471218569]
+[node name="GeneralFloor" type="MeshInstance3D" parent="Floor" unique_id=471218569]
 transform = Transform3D(30, 0, 0, 0, 1, 0, 0, 0, 15, 0, 0, 0)
+mesh = SubResource("BoxMesh_e55i2")
+
+[node name="CourtFloor" type="MeshInstance3D" parent="Floor" unique_id=962974112]
+transform = Transform3D(18, 0, 0, 0, 1, 0, 0, 0, 9, 0, 0.0069024563, 0)
+material_override = ExtResource("1_e55i2")
 mesh = SubResource("BoxMesh_e55i2")
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=1780100363]
@@ -19,3 +31,10 @@ transform = Transform3D(0.5047937, 0.95612055, 0, -0.9202928, 0.5244457, 0, 0, 0
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1322018445]
 transform = Transform3D(-4.3711392e-08, 0, -1.0000001, 0, 1, 0, 1.0000001, 0, -4.3711392e-08, -14.148553, -8.315752, 0)
+
+[node name="Net" type="CollisionShape3D" parent="." unique_id=872024805]
+shape = SubResource("BoxShape3D_pchfx")
+
+[node name="Mesh_Net" type="MeshInstance3D" parent="Net" unique_id=1177277018]
+transform = Transform3D(0.12, 0, 0, 0, 4.86, 0, 0, 0, 9, 0, 0, 0)
+mesh = SubResource("BoxMesh_40bjb")
